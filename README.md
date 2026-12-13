@@ -2,6 +2,8 @@
 
 This is the build log for my Doron300 delta printer. The electronics bring together a Spider H7 mainboard, an EBB42 toolboard and a 7-inch KlipperScreen unit with its own Linux host and onboard eMMC. The build also has a CPAP part-cooling setup, two chamber heaters and a separate ESPHome controller for the lower compartment.
 
+[Read the illustrated build diary](docs/BUILD-DIARY.md).
+
 ## Hardware overview
 
 | Subsystem | Hardware in this build |
