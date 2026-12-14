@@ -4,6 +4,8 @@ This is the build log for my Doron300 delta printer. The electronics bring toget
 
 [Read the illustrated build diary](docs/BUILD-DIARY.md).
 
+[Browse the printable STL files](stl/README.md).
+
 ## Hardware overview
 
 | Subsystem | Hardware in this build |
