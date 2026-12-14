@@ -100,6 +100,15 @@ The side skirts were nearly complete, with the connections hidden inside. An une
 
 The December ABS slicer projects preserve several skirt variants for sides A, B and C and upper and lower C-tower covers. I also saved separate mirrored and unmirrored PETG diffuser projects for the H2D. Both contain an object named `Light diffusor B column V01`. Those plates record diffuser iterations for the B-column. The Kalico lighting configuration above is for the D-column.
 
+## December 14 · Upper CA Skirt V02 repairs
+
+The first STL exports of the left, middle and right Upper CA Skirts had edges shared by four triangles. In Fusion, those spots traced back to four places where surfaces met along an edge, one on each outer skirt and two on the middle skirt.
+
+The V02 repair adds a local cylindrical relief with a 0.30 mm radius at each contact. All three Fusion exports passed checks for closed, consistently oriented meshes. The checks also confirmed that the separate interior shells sit inside the outer surfaces. The repaired parts still need a print and fit check.
+
+- Checked STLs [Left V02](../stl/side-skirts/Upper%20CA%20Skirt%20Left%20V02.stl), [Middle V02](../stl/side-skirts/Upper%20CA%20Skirt%20Middle%20V02.stl) and [Right V02](../stl/side-skirts/Upper%20CA%20Skirt%20Right%20V02.stl)
+- [Complete repaired assembly exported from Fusion v3 as STEP](https://github.com/huskyte/doron300-build/releases/download/cad-v424/Doron300-v424-Fusion-v3.step)
+
 ## Next on the bench
 
 - Finish connecting the D-column NeoPixel strip and test the light output.
