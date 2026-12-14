@@ -1,6 +1,6 @@
 # Doron300 printable parts
 
-This directory contains 32 printable parts for the Doron300. The first 16 files are the existing STL exports. The 16 additions were exported from the v424 STEP assembly and checked for closed, consistently oriented triangle meshes. Import the STLs in millimeters. Physical fit for the new exports remains to be verified.
+This directory contains 35 printable parts for the Doron300. The first 16 files are the existing STL exports. Sixteen files were exported from the v424 STEP assembly, and the three Upper CA Skirt V02 files were repaired and exported in Fusion. These 19 files were checked for closed, consistently oriented triangle meshes. Import the STLs in millimeters. Physical fit for the new exports remains to be verified.
 
 ## Side skirts
 
@@ -20,6 +20,10 @@ This directory contains 32 printable parts for the Doron300. The first 16 files 
 - [C Side Skirt 3 V02](side-skirts/C%20Side%20Skirt%203%20V02.stl)
 - [C Side Skirt 4 V02](side-skirts/C%20Side%20Skirt%204%20V02.stl)
 - [C Side Skirt 5 V02](side-skirts/C%20Side%20Skirt%205%20V02.stl)
+
+- [Upper CA Skirt Left V02](side-skirts/Upper%20CA%20Skirt%20Left%20V02.stl)
+- [Upper CA Skirt Middle V02](side-skirts/Upper%20CA%20Skirt%20Middle%20V02.stl)
+- [Upper CA Skirt Right V02](side-skirts/Upper%20CA%20Skirt%20Right%20V02.stl)
 
 ## C-tower covers and ducts
 
