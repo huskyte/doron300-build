@@ -1,6 +1,6 @@
 # Doron300 printable parts
 
-This first set contains 16 STL files that match named parts in the Doron300 v424 assembly. The filenames retain the existing revision numbers. Import the STLs in millimeters. This is a partial set for the enclosure and lighting. Fit between the revised upper corners and ducts remains to be checked.
+This directory contains 25 printable parts for the Doron300. The first 16 files are the existing STL exports. The nine additions below were exported from named solids in the v424 STEP assembly and checked for closed, consistently oriented triangle meshes. Import the STLs in millimeters. Physical fit for the new exports remains to be verified.
 
 ## Side skirts
 
@@ -15,6 +15,9 @@ This first set contains 16 STL files that match named parts in the Doron300 v424
 - [B Side Skirt 4c V02](side-skirts/B%20Side%20Skirt%204c%20V02.stl)
 - [B Side Skirt 5c V02](side-skirts/B%20Side%20Skirt%205c%20V02.stl)
 
+- [C Side Skirt 3 V02](side-skirts/C%20Side%20Skirt%203%20V02.stl)
+- [C Side Skirt 4 V02](side-skirts/C%20Side%20Skirt%204%20V02.stl)
+
 ## C-tower covers and ducts
 
 - [Lower C Tower Cover V02](c-tower/Lower%20C%20Tower%20Cover%20V02.stl)
@@ -23,6 +26,19 @@ This first set contains 16 STL files that match named parts in the Doron300 v424
 - [C Tower Heat Pipe 5 Left V01](c-tower/C%20Tower%20Heat%20Pipe%205%20Left%20V01.stl)
 - [C Tower Heat Pipe 6 Left V01](c-tower/C%20Tower%20Heat%20Pipe%206%20Left%20V01.stl)
 
+- [C Tower Heat Pipe 2 Left V01](c-tower/C%20Tower%20Heat%20Pipe%202%20Left%20V01.stl)
+
 ## Lighting
 
 - [Light diffusor B column V01](lighting/Light%20diffusor%20B%20column%20V01.stl)
+
+## Upper enclosure
+
+The A and B upper rails are approximately 420.5 mm long. Check the available build area and orientation in your slicer.
+
+- [A Tower Upper Rail Side Blank V01](enclosure/A%20Tower%20Upper%20Rail%20Side%20Blank%20V01.stl)
+- [B Tower Upper Rail Side Blank V01](enclosure/B%20Tower%20Upper%20Rail%20Side%20Blank%20V01.stl)
+- [Upper Lid V01](enclosure/Upper%20Lid%20V01.stl)
+- [A Tower Upper Insulation Top V02](enclosure/A%20Tower%20Upper%20Insulation%20Top%20V02.stl)
+- [A Tower Upper Insulation Middle V01](enclosure/A%20Tower%20Upper%20Insulation%20Middle%20V01.stl)
+- [B Tower Upper Insulation Top V01](enclosure/B%20Tower%20Upper%20Insulation%20Top%20V01.stl)
