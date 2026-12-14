@@ -32,6 +32,8 @@ On September 18, the Kalico host moved to `v2026.09.00-5-g84a41057`. Both USB-co
 
 ## December 2026 · Lower-compartment cooling and D-column lighting
 
+The [Doron300 Lower ESPHome sidekick](esphome/README.md) monitors the lower electronics compartment and controls the UHP-350 fan. Its configuration and a secrets template are included.
+
 The lower ESPHome controller now ramps the fan during normal operation. It can rise by up to seven of its 20 steps per second and fall by up to four. The controller still calls for full cooling immediately if the temperature is high or sensor readings are missing. The OTA update succeeded and Home Assistant showed fresh measurements and active automatic control. The effect on noise remains untested.
 
 The ESPHome API also experienced intermittent disconnects. It was reachable again during later checks, and the cause remains open.
