@@ -6,6 +6,8 @@ This is the build log for my Doron300 delta printer. The electronics bring toget
 
 [Browse the printable STL files](stl/README.md).
 
+[Download the full v424 STEP assembly](https://github.com/huskyte/doron300-build/releases/tag/cad-v424).
+
 ## Hardware overview
 
 | Subsystem | Hardware in this build |
