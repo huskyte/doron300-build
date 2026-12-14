@@ -6,7 +6,8 @@ This is the build log for my Doron300 delta printer. The electronics bring toget
 
 [Browse the printable STL files](stl/README.md).
 
-[Download the full v424 STEP assembly](https://github.com/huskyte/doron300-build/releases/tag/cad-v424).
+- [Fusion v3 STEP assembly](https://github.com/huskyte/doron300-build/releases/download/cad-v424/Doron300-v424-Fusion-v3.step) — repaired assembly with all three Upper CA Skirts V02.
+- [Original v424 STEP assembly (ZIP)](https://github.com/huskyte/doron300-build/releases/download/cad-v424/Doron300-v424-STEP.zip) — original reference.
 
 ## Hardware overview
 
