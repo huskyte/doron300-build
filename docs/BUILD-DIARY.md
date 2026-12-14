@@ -4,6 +4,8 @@
 
 *December 13, 2026. The red-and-white enclosure, round build plate and unlit LED strip. Wiring is still visible at the top and inside the enclosure.*
 
+The [construction gallery](CONSTRUCTION-GALLERY.md) follows the early CAD revisions from April 3 to June 16, with 47 CAD views and a printer-camera frame from June 10.
+
 ## March–April · Base and compartment prototypes
 
 The earliest clearly labeled Doron300 slicer project I found was saved on March 26. The X1C project includes a segmented lower-base prototype named `Untere Base Puzzle V01`, alongside other objects. An H2S project saved on April 6 groups the compartment floor and the underside of the upper floor. These saved projects date the prototypes in the project archive. The delivery date still needs a separate record.
@@ -108,6 +110,8 @@ The V02 repair adds a local cylindrical relief with a 0.30 mm radius at each con
 
 - Checked STLs [Left V02](../stl/side-skirts/Upper%20CA%20Skirt%20Left%20V02.stl), [Middle V02](../stl/side-skirts/Upper%20CA%20Skirt%20Middle%20V02.stl) and [Right V02](../stl/side-skirts/Upper%20CA%20Skirt%20Right%20V02.stl)
 - [Complete repaired assembly exported from Fusion v3 as STEP](https://github.com/huskyte/doron300-build/releases/download/cad-v424/Doron300-v424-Fusion-v3.step)
+
+The [Kalico configuration snapshot](../klipper/README.md) documents the settings from the December 9 Klipper Backup.
 
 ## Next on the bench
 
