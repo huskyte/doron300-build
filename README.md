@@ -39,4 +39,4 @@ The lower ESPHome controller now ramps the fan during normal operation. It can r
 
 The ESPHome API also experienced intermittent disconnects. It was reachable again during later checks, and the cause remains open.
 
-Kalico loads two 50-pixel NeoPixel strips with the LEDs initially off. The C-column strip (`c_saeule`) uses PD3 on the Spider H7. The 5 V A–B strip (`ab_saeule`) uses PD3 on the EBB42. Both strip configurations loaded after a host reboot. The RGB channel order still needs a physical test on each strip.
+Kalico loads two 50-pixel NeoPixel strips with the LEDs initially off. The C-column strip (`c_saeule`) uses PD3 on the Spider H7. The 5 V A–B strip (`ab_saeule`) uses PD3 on the EBB42. Both strip configurations loaded after a host reboot. Both strips were tested at the printer and work.

@@ -115,12 +115,11 @@ The [Kalico configuration snapshot](../klipper/README.md) documents the settings
 
 ## December 15 · Portrait display and column lighting
 
-I fitted the upper corner on column C and the cover on the A–C side of column A. The EBB42 is supplied with 24 V over AWG20 wiring. The new 5 V, 50-pixel strip on the EBB42 is `ab_saeule`. The original 50-pixel strip on the Spider H7 is `c_saeule`. After rebooting the printer host, Kalico reported both strips and returned to standby.
+I fitted the upper corner on column C and the cover on the A–C side of column A. The EBB42 is supplied with 24 V over AWG20 wiring. The new 5 V, 50-pixel strip on the EBB42 is `ab_saeule`. The original 50-pixel strip on the Spider H7 is `c_saeule`. Both strips were tested at the printer and work. After rebooting the printer host, Kalico reported both strips and returned to standby.
 
 The 7-inch display now runs KlipperScreen at **480 × 800** with orange accents on an anthracite background. The panel's packed 24-bit framebuffer prevented the stock Xorg driver from rotating the picture. A direct test pattern established the correct direction for the mounted screen. A separate Xorg module now rotates the picture as it copies pixels to the framebuffer, and a libinput calibration matrix maps touch to the portrait layout. I confirmed the image and touch on the panel, then rebooted the host and confirmed that the portrait display loaded again. The [display notes](electronics/klipperscreen-portrait.md) record the configuration and how to return to landscape.
 
 ## Next on the bench
 
-- Test red, green and blue on each NeoPixel strip to verify channel order.
 - Investigate the lower ESP32-S3 restarts once the printer can be turned around.
 - Collect the STL and STEP files and match them to the physical parts.
