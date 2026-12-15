@@ -14,7 +14,7 @@ This is the build log for my Doron300 delta printer. The electronics bring toget
 | Subsystem | Hardware in this build |
 | --- | --- |
 | Motion | Doron300 delta printer |
-| Mainboard | FYSETC Spider v3.0 H7 with STM32H723, connected to the host over USB |
+| Mainboard | FYSETC Spider v3.0 H7 with STM32H723, connected to the host over USB. [Spider v3.0 H7 pinout diagram](docs/electronics/spider-v3-h7--gpio-and-pin-assignments.png) |
 | Toolboard | EBB42 with STM32G0B1, connected to the host over USB. [EBB42 pinout diagram](docs/electronics/ebb42-pinout.png) |
 | Host and display | 7-inch KlipperScreen unit with integrated ARM64 Linux host, a board marked `TFT_V0.4` and 14.6 GiB of onboard Samsung eMMC. The exact retail model remains unconfirmed. |
 | Part cooling | CPAP blower setup |
