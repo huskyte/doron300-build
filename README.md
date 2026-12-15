@@ -20,7 +20,8 @@ This is the build log for my Doron300 delta printer. The electronics bring toget
 | Part cooling | CPAP blower setup |
 | Chamber heating | Two PTC heaters with dedicated fans |
 | Lower compartment | Separate ESPHome controller for temperature monitoring and fan control |
-| D-column lighting | Spider H7 PD3 configured for a 50-pixel GRB NeoPixel strip. Physical output still needs testing. |
+| A–B lighting | EBB42 PD3 configured for a 50-pixel, 5 V strip named `ab_saeule` in Kalico. |
+| C-column lighting | Spider H7 PD3 configured for a 50-pixel GRB NeoPixel strip. Physical output still needs testing. |
 
 ## September 2026 · Updating the host
 
@@ -30,7 +31,7 @@ The Moonraker update exposed two constraints of the integrated host. Compiling a
 
 On September 18, the Kalico host moved to `v2026.09.00-5-g84a41057`. Both USB-connected MCUs stayed on `v0.12.0-752-g3b98cf51`, with the Spider H7 running at 400 MHz and the EBB42 at 64 MHz. After a controlled restart, the host reached `ready` with both boards connected. That check covered startup and MCU communication with the printer idle. A candidate Spider H7 image built from the newer source used 520 MHz and remained unflashed.
 
-## December 2026 · Lower-compartment cooling and D-column lighting
+## December 2026 · Lower-compartment cooling and C-column lighting
 
 The [Doron300 Lower ESPHome sidekick](esphome/README.md) monitors the lower electronics compartment and controls the UHP-350 fan. Its configuration and a secrets template are included.
 
@@ -38,4 +39,4 @@ The lower ESPHome controller now ramps the fan during normal operation. It can r
 
 The ESPHome API also experienced intermittent disconnects. It was reachable again during later checks, and the cause remains open.
 
-Kalico now loads a configuration for a 50-pixel GRB NeoPixel strip on the D-column, using PD3 on the Spider H7 and starting with the LEDs off. The configuration loaded successfully. Physical light output still needs a check.
+Kalico now loads a configuration for a 50-pixel GRB NeoPixel strip on the C-column (`c_saeule`), using PD3 on the Spider H7 and starting with the LEDs off. The configuration loaded successfully. Physical light output still needs a check.

@@ -90,17 +90,17 @@ The Moonraker update hit the host’s memory limit during a dependency build. On
 
 I started with a rough effector layout to see where the parts needed to sit and how their placement would affect the center of gravity. Where exact CAD models were unavailable, I used similar models for the initial layout and made a draft print to check the fit. The slicer project saved that morning, `C1 ABS Effector V5.3mf`, contains `Effector Full Design v5.stl`. The build thread has two images of this stage.
 
-## December 9 · Cooling and the D-column
+## December 9 · Cooling and the C-column
 
 I added a gradual fan ramp to the lower-compartment ESPHome controller. The controller still calls for full cooling immediately at high temperatures or when sensor readings go missing. The firmware update and telemetry were verified. The change in fan noise remains to be checked.
 
-On the printer side, Kalico loaded the configuration for a 50-pixel GRB strip on the D-column. The December 13 photo captures the enclosure before the final hookup and light test.
+On the printer side, Kalico loaded the configuration for a 50-pixel GRB strip on the C-column. The December 13 photo captures the enclosure before the final hookup and light test.
 
 ## December 13 · Side skirts and lighting
 
 The side skirts were nearly complete, with the connections hidden inside. An unexpected 1.48 mm difference at the upper corners left the ducts out of alignment. The Matchstick wiring was mostly in place, with one signal connection still to make.
 
-The December ABS slicer projects preserve several skirt variants for sides A, B and C and upper and lower C-tower covers. I also saved separate mirrored and unmirrored PETG diffuser projects for the H2D. Both contain an object named `Light diffusor B column V01`. Those plates record diffuser iterations for the B-column. The Kalico lighting configuration above is for the D-column.
+The December ABS slicer projects preserve several skirt variants for sides A, B and C and upper and lower C-tower covers. I also saved separate mirrored and unmirrored PETG diffuser projects for the H2D. Both contain an object named `Light diffusor B column V01`. Those plates record diffuser iterations for the B-column. The Kalico lighting configuration above is for the C-column.
 
 ## December 14 · Upper CA Skirt V02 repairs
 
@@ -115,6 +115,6 @@ The [Kalico configuration snapshot](../klipper/README.md) documents the settings
 
 ## Next on the bench
 
-- Finish connecting the D-column NeoPixel strip and test the light output.
+- Finish connecting the C-column NeoPixel strip and test the light output.
 - Rotate the screen by 90° and settle on its color scheme. Take a before-and-after photo.
 - Collect the STL and STEP files and match them to the physical parts.
