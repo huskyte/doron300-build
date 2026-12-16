@@ -119,6 +119,12 @@ I fitted the upper corner on column C and the cover on the A–C side of column 
 
 The 7-inch display now runs KlipperScreen at **480 × 800** with orange accents on an anthracite background. The panel's packed 24-bit framebuffer prevented the stock Xorg driver from rotating the picture. A direct test pattern established the correct direction for the mounted screen. A separate Xorg module now rotates the picture as it copies pixels to the framebuffer, and a libinput calibration matrix maps touch to the portrait layout. I confirmed the image and touch on the panel, then rebooted the host and confirmed that the portrait display loaded again. The [display notes](electronics/klipperscreen-portrait.md) record the configuration and how to return to landscape.
 
+## December 16 · C-column heatpipe and seals
+
+The V01 exports include the vertical BC heatpipe assembly and a double set of seals. The seal export contains 14 separate closed mesh components. The vertical channel export has 15 non-manifold edges and still needs mesh repair before slicing. The [heatpipe STL index](../stl/README.md#heatpipe-v01-exports) links both original exports.
+
+![CAD view of the C-column heatpipe with the seals highlighted in blue.](images/doron300-december-heatpipe-bc.png)
+
 ## Next on the bench
 
 - Investigate the lower ESP32-S3 restarts once the printer can be turned around.

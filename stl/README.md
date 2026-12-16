@@ -1,6 +1,6 @@
 # Doron300 printable parts
 
-This directory contains 35 printable parts for the Doron300. The first 16 files are the existing STL exports. Sixteen files were exported from the v424 STEP assembly, and the three Upper CA Skirt V02 files were repaired and exported in Fusion. These 19 files were checked for closed, consistently oriented triangle meshes. Import the STLs in millimeters. Physical fit for the new exports remains to be verified.
+This directory contains the Doron300 STL exports. The first 16 files are the existing STL exports. Sixteen files were exported from the v424 STEP assembly, and the three Upper CA Skirt V02 files were repaired and exported in Fusion. These 19 files were checked for closed, consistently oriented triangle meshes. Import the STLs in millimeters. Physical fit for the new exports remains to be verified.
 
 ## Side skirts
 
@@ -34,6 +34,11 @@ This directory contains 35 printable parts for the Doron300. The first 16 files 
 - [C Tower Heat Pipe 6 Left V01](c-tower/C%20Tower%20Heat%20Pipe%206%20Left%20V01.stl)
 
 - [C Tower Heat Pipe 2 Left V01](c-tower/C%20Tower%20Heat%20Pipe%202%20Left%20V01.stl)
+
+## Heatpipe V01 exports
+
+- [C Heatpipe vertical BC V01](heatpipes/C%20Heatpipe%20vertical%20BC%20V01.stl) · Original assembly-position export. Mesh inspection found 15 non-manifold edges, which should be repaired before slicing.
+- [Heatpipe Seals Doubleset V01](heatpipes/Heatpipe%20Seals%20Doubleset%20V01.stl) · Fourteen separate closed mesh components in assembly positions. Separate and arrange them on the print bed before slicing.
 
 ## Lighting
 
